@@ -1,0 +1,28 @@
+# Pharmaceutical Sales Analytics - Required Python Packages
+# Install all packages: pip install -r requirements.txt
+
+# Data manipulation and analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database connectivity
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Data visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Statistical analysis and forecasting
+scipy>=1.10.0
+statsmodels>=0.14.0
+
+# Jupyter notebooks
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+
+# Additional utilities
+openpyxl>=3.1.0
+python-dateutil>=2.8.0
